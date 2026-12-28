@@ -1,27 +1,19 @@
 # Noto Serif Ethiopic
 
-Noto Serif Ethiopic is the serif of Google's Noto collection for the Ethiopic script, by the Monotype design team.
+Noto Serif Ethiopic is a serif typeface in the Noto collection of Google, by the Monotype design team.
 
 Scripts: Ethiopic.
 
-| Folder | Styles | Version | In texish |
-|---|---|---|---|
-| `fonts/NotoSerifEthiopic` | Regular, Bold | 2.102 | `ethiopic` |
+Styles: Regular and bold.
 
-## Where it is from
+Add it to a project:
 
-The project is at [notofonts/ethiopic](https://github.com/notofonts/ethiopic).
+    texish add ethiopic
 
-**The two files are cut**, Regular at weight 400 and Bold at 700, from the variable font `NotoSerifEthiopic[wdth,wght].ttf` that Google Fonts gives, with fontTools and with no other change to the design or its tables. They are collected here for [texish](https://github.com/texish/texish).
+and name it in the document:
 
-## In texish
+    \typeface{ethiopic}
 
-    {\typeface{ethiopic} …}
+The Regular and Bold files were made from the variable font `NotoSerifEthiopic[wdth,wght].ttf` with fontTools, at weights 400 and 700.
 
-It comes with the other typefaces of texish: `brew install edadma/tap/texish-fonts`.
-
-## License
-
-Noto Serif Ethiopic is under the SIL Open Font License 1.1. The text is in `LICENSE`, and beside the fonts in each folder.
-
-> Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ethiopic)
+The license is the SIL Open Font License 1.1. Its text is in `LICENSE` and beside the fonts.
