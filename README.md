@@ -12,7 +12,7 @@ Add it to a project:
 
 and name it in the document:
 
-    \typeface{ethiopic}
+    \setmainfont{Noto Serif Ethiopic}
 
 The Regular and Bold files were made from the variable font `NotoSerifEthiopic[wdth,wght].ttf` with fontTools, at weights 400 and 700.
 
